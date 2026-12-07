@@ -197,3 +197,12 @@ lint → test (matrix, 3 versions) → docker build → OIDC deploy to staging �
 - **The capstone is the goal.** If you can build the full Day 3 pipeline from scratch without referencing notes, you've genuinely got the skills.
 - **OIDC is worth the afternoon.** Ditching static AWS keys for short-lived tokens is a meaningful security improvement and increasingly expected in professional environments.
 
+## Dingo Reference
+
+`agy` to run AGY.
+
+### Linting
+```sh
+black --check ../__init__.py 
+black --preview __init__.py 
+```sh
